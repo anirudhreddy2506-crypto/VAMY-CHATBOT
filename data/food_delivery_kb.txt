@@ -1,0 +1,11 @@
+user_query,intent,category,response
+Explain food order delivery stages,order_lifecycle,info,Food delivery usually includes order placement preparation pickup and final delivery
+What happens after order placement,order_process,info,After placing an order the restaurant confirms it and starts preparing the food
+What does preparing mean in food delivery,preparation_stage,info,Preparing means the restaurant is cooking and packaging your food
+When is a delivery partner assigned,delivery_assignment,info,A delivery partner is assigned once the order is ready or nearly ready
+What does picked up mean,pickup_stage,info,Picked up means the delivery partner has collected the food from the restaurant
+What happens after pickup,delivery_stage,info,After pickup the delivery partner travels to your location
+Why is my food delivery delayed,delay_reason,issue,Delays can occur due to traffic weather restaurant load or partner availability
+Can delivery time change,delivery_time,info,Yes estimated delivery times may change due to real world conditions
+Why was my order cancelled,order_cancellation,issue,Orders may be cancelled due to restaurant issues or delivery partner unavailability
+Does the app track my order,order_tracking,info,This bot explains general order stages and does not track real orders
